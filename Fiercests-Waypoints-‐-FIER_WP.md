@@ -1,5 +1,3 @@
-# Fiercests Waypoints - FIER_WP
-
 This mod is client-side only.
 
 ## Variant: FIER_WP3
