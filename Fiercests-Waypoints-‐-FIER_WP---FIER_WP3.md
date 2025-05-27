@@ -14,11 +14,9 @@ If you want to allow more than 1 or 3 waypoints, you can override the limit in y
 1. Create a new mod or use an existing one.  
    Make sure it uses `FIER_WP` as a dependency.
 
-2. **Create a script file** in your mod and paste the following code:
-
-   ```c
-   modded class FIER_WP_WaypointCore {
-       override static int GET_MAX_WAYPOINTS() {
-           return 3; // Change this number to your desired max
-       }
-   }
+2. Create a script file in your mod and paste the following code:
+```c
+modded class FIER_WP_WaypointCore {
+  private static const int MAX_WAYPOINTS = 5; // Your number here
+}
+```
