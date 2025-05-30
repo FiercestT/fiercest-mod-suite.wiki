@@ -7,7 +7,7 @@ It is functionally identical to `FIER_WP`, but includes a built-in override for 
 
 ## Changing the Maximum Number of Waypoints
 
-If you want to allow more than 1 or 3 waypoints, you can override the limit in your own mod.
+If you want to allow more than 1 or 3 waypoints, you can override the limit in your own mod, if you know what you're doing, you can control it dynamically.
 
 1. Create a new mod or use an existing one.  
    Make sure it uses `FIER_WP` as a dependency.
